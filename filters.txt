@@ -1,0 +1,117 @@
+! Title: LinkedIn Scam & AI Aggregator Job Blocker
+! Description: Blocks predatory AI data harvesters and referral scam farms on LinkedIn Job Search
+! Homepage: https://github.com/dwoydig/fakejob-filter
+! License: https://github.com/dwoydig/fakejob-filter/blob/main/LICENSE
+! Expires: 7 days
+! Last modified: 2026-08-06
+! Version: 1.0.0
+!
+! Usage: Paste this list into your ad-blocker's custom filter list.
+! Compatible with uBlock Origin, AdGuard, and other adblockers supporting Adblock Plus syntax.
+!
+! ==============================
+! AI Data Harvester Job Aggregators
+! ==============================
+! These sites scrape job listings and harvest applicant data for AI training and resale.
+
+! Jobright.ai - AI-powered job aggregator harvesting resume data
+linkedin.com##li.job-card-container[data-job-id]:has(a[href*="jobright.ai"])
+linkedin.com##li.job-card-container:has(a.job-card-list__title[href*="jobright.ai"])
+
+! Talentprise - AI data harvester
+linkedin.com##li.job-card-container:has(a[href*="talentprise.com"])
+
+! Lensa - AI aggregator known for data harvesting
+linkedin.com##li.job-card-container:has(a[href*="lensa.com"])
+
+! Nexxt - aggregator reselling applicant data
+linkedin.com##li.job-card-container:has(a[href*="nexxt.com"])
+
+! Ladders - harvests resume/profile data
+linkedin.com##li.job-card-container:has(a[href*="theladders.com"])
+
+! Jora - AI aggregator scraping jobs
+linkedin.com##li.job-card-container:has(a[href*="jora.com"])
+
+! Adzuna - aggregator reselling data
+linkedin.com##li.job-card-container:has(a[href*="adzuna.com"])
+
+! JobLeads - lead generation / data harvesting
+linkedin.com##li.job-card-container:has(a[href*="jobleads.com"])
+
+! Ziprecruiter redirects used for tracking
+linkedin.com##li.job-card-container:has(a[href*="ziprecruiter.com/jobs/"])
+
+! CareerBuilder - known data broker
+linkedin.com##li.job-card-container:has(a[href*="careerbuilder.com"])
+
+! Snagajob - data harvesting aggregator
+linkedin.com##li.job-card-container:has(a[href*="snagajob.com"])
+
+! Trovit - aggregator
+linkedin.com##li.job-card-container:has(a[href*="trovit.com"])
+
+! Jooble - aggregator reselling data
+linkedin.com##li.job-card-container:has(a[href*="jooble.org"])
+
+! Neuvoo/Talent.com - large aggregator, data broker
+linkedin.com##li.job-card-container:has(a[href*="talent.com"])
+linkedin.com##li.job-card-container:has(a[href*="neuvoo.com"])
+
+! GetWork - scraper aggregator
+linkedin.com##li.job-card-container:has(a[href*="getwork.com"])
+
+! Jobcase - data harvesting community job board
+linkedin.com##li.job-card-container:has(a[href*="jobcase.com"])
+
+! Jobbio - AI lead-gen job board
+linkedin.com##li.job-card-container:has(a[href*="jobbio.com"])
+
+! TalentNow - AI aggregator
+linkedin.com##li.job-card-container:has(a[href*="talentnow.com"])
+
+! ==============================
+! Referral Scam Farms
+! ==============================
+! These sites post fake or misleading job listings to collect referral fees, leads, or clicks.
+
+! EasyApply-style redirect farms
+linkedin.com##li.job-card-container:has(a[href*="apply4.me"])
+linkedin.com##li.job-card-container:has(a[href*="applynow.io"])
+linkedin.com##li.job-card-container:has(a[href*="recruitcrm.io/apply"])
+
+! Workstream - known referral farm patterns
+linkedin.com##li.job-card-container:has(a[href*="workstream.us"])
+
+! Fountain - referral scam aggregator
+linkedin.com##li.job-card-container:has(a[href*="getfountain.com"])
+
+! Hirequest / Command Center - fake listings
+linkedin.com##li.job-card-container:has(a[href*="hirequest.com"])
+
+! Staff4Me / Staff4U - scam placement farms
+linkedin.com##li.job-card-container:has(a[href*="staff4me.com"])
+linkedin.com##li.job-card-container:has(a[href*="staff4u.com"])
+
+! Hire-Intelligence - scam referral farm
+linkedin.com##li.job-card-container:has(a[href*="hire-intelligence.com"])
+
+! JobsInTheMoney - referral scam
+linkedin.com##li.job-card-container:has(a[href*="jobsinthemoney.com"])
+
+! MyCNAjobs / CNA referral farms
+linkedin.com##li.job-card-container:has(a[href*="mycnajobs.com"])
+
+! Scam-pattern: redirect through suspicious tracking domains
+linkedin.com##li.job-card-container:has(a[href*="jobapply.link"])
+linkedin.com##li.job-card-container:has(a[href*="job-apply.net"])
+linkedin.com##li.job-card-container:has(a[href*="applynow.link"])
+
+! ==============================
+! Generic LinkedIn UI Filters
+! ==============================
+! Block promoted/sponsored job cards from known bad actors by label (uBlock cosmetic)
+linkedin.com##li.job-card-container:has(.job-card-container__footer-item:has-text(/AI Matched/i))
+
+! Remove "More jobs for you" AI recommendation spam section
+www.linkedin.com##.jobs-job-board-list__item:has(.job-card-container__company-name:has-text(/staffing|recruitment agency|talent solutions/i))
