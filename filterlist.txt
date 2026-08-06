@@ -1,0 +1,61 @@
+[Adblock Plus 2.0]
+! Title: LinkedIn Scam & AI Aggregator Job Blocker
+! Description: Blocks predatory AI data harvesters and referral scam farms on LinkedIn Job Search.
+! Version: 1.0.0
+! Expires: 1 days
+! Homepage: https://github.com
+
+! --- TARGETED COMPANY FILTERS ---
+
+! Block Crossing Hurdles
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Crossing Hurdles/i)
+linkedin.com##.job-card-container:has-text(/Crossing Hurdles/i)
+
+! Block Mercor AI
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Mercor/i)
+linkedin.com##.job-card-container:has-text(/Mercor/i)
+
+! Block Micro1
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Micro1/i)
+linkedin.com##.job-card-container:has-text(/Micro1/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/micro.1/i)
+
+! Block Hire Feed
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Hire Feed/i)
+linkedin.com##.job-card-container:has-text(/Hire Feed/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Hire Feed/i)
+
+! Block Quick Hire Staffing
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Quick Hire Staffing/i)
+linkedin.com##.job-card-container:has-text(/Quick Hire Staffing/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/Quick Hire Staffing/i)
+
+! Block Hired for referral scam micro1.ai
+linkedin.com##.jobs-search-results-list__list-item:has-text(/hired/i)
+linkedin.com##.job-card-container:has-text(/hired/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/hired/i)
+
+! Block Alignerr as AI data aggregator
+linkedin.com##.jobs-search-results-list__list-item:has-text(/alignerr/i)
+linkedin.com##.job-card-container:has-text(/alignerr/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/alignerr/i)
+
+! Block Twine as AI data aggregator
+linkedin.com##.jobs-search-results-list__list-item:has-text(/twine/i)
+linkedin.com##.job-card-container:has-text(/twine/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/twine/i)
+
+! Block DataAnnotation as AI data aggregator
+linkedin.com##.jobs-search-results-list__list-item:has-text(/dataannotation/i)
+linkedin.com##.job-card-container:has-text(/dataannotation/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/dataannotation/i)
+
+! Block Jobs Ai as AI data aggregator
+linkedin.com##.jobs-search-results-list__list-item:has-text(/jobs ai/i)
+linkedin.com##.job-card-container:has-text(/jobs ai/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/jobs ai/i) 
+
+! Block Grizzly AI as AI data aggregator
+linkedin.com##.jobs-search-results-list__list-item:has-text(/grizzly ai/i)
+linkedin.com##.job-card-container:has-text(/grizzly ai/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/grizzly ai/i)
